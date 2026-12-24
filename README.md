@@ -1,5 +1,7 @@
 # VERTYX
 
+Versión actual: v19 (24/12/2026) · Jugar: https://nachtfee.github.io/VERTYX/
+
 Demo por invitación. El juego está cifrado y solo se abre con clave.
 
 © 2026 Laia Hoyos Fernández · Soolho Investment SRLS. Todos los derechos reservados. No se concede ninguna licencia de uso, copia ni modificación.
