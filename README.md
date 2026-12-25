@@ -1,6 +1,6 @@
 # VERTYX
 
-Versión actual: v22 (25/12/2026) · Jugar: https://nachtfee.github.io/VERTYX/
+Versión actual: v25 (25/12/2026) · Jugar: https://nachtfee.github.io/VERTYX/
 
 Demo por invitación. El juego está cifrado y solo se abre con clave.
 
