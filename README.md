@@ -1,6 +1,6 @@
 # VERTYX
 
-Versión actual: v25 (25/12/2026) · Jugar: https://nachtfee.github.io/VERTYX/
+Versión actual: v35 (27/12/2026) · Jugar: https://nachtfee.github.io/VERTYX/
 
 Demo por invitación. El juego está cifrado y solo se abre con clave.
 
@@ -8,4 +8,4 @@ Demo por invitación. El juego está cifrado y solo se abre con clave.
 
 Idea, deporte y dirección: Laia Hoyos Fernández · Ideazione, sport e direzione: Laia Hoyos Fernández. Programación y gráficos hechos con IA; equipos y jugadoras ficticios.
 
-Las capturas de movimiento incluyen datos de mocap.cs.cmu.edu (base creada con financiación NSF EIA-0196217). Three.js, licencia MIT.
+Las capturas de movimiento incluyen datos de mocap.cs.cmu.edu (base creada con financiación NSF EIA-0196217). Three.js, licencia MIT. Los avisos completos de terceros van dentro del juego.
