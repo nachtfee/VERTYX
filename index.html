@@ -14,6 +14,6 @@
       const h = await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream("gzip"))).text(); try { localStorage.setItem("vtx_clave", lim(cl)); } catch {} history.replaceState(null, "", location.pathname + location.search); document.open(); document.write(h); document.close();
     } catch (e) { $("b").disabled = false; if (paso === "clave") try { localStorage.removeItem("vtx_clave"); } catch {} di(paso === "red" ? "Sin conexión, prueba otra vez · Connessione assente, riprova" : paso === "clave" ? "Esa clave no es · Chiave errata" : "Este navegador no puede abrirlo · Browser non compatibile"); }
   }
-  $("f").addEventListener("submit", (e) => { e.preventDefault(); abre($("c").value); }); let g = decodeURIComponent(location.hash.slice(1)); try { g = g || localStorage.getItem("vtx_clave"); } catch {} if (g) abre(g);
+  $("f").addEventListener("submit", (e) => { e.preventDefault(); abre($("c").value); }); let g = ""; try { g = decodeURIComponent(location.hash.slice(1)); } catch {} const ti = g.indexOf("~"); if (ti >= 0) { const r = g.slice(ti).match(/^~[\w-]{12,4000}/); g = g.slice(0, ti); try { r && sessionStorage.setItem("vtx_reto", r[0]); } catch {} } try { g = g || localStorage.getItem("vtx_clave"); } catch {} if (g) abre(g);
 })();
 </script></body></html>
